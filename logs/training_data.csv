@@ -255,3 +255,4 @@ date,ticker,rsi,macd_diff,sma20_ratio,sma50_ratio,atr_ratio,vol_ratio,volatility
 2026-11-26,UPL.NS,,,,,,,,,,,,17.67,,TARGET_HIT,0.5,1
 2026-11-30,ITC.NS,,,,,,,,,,,,16.55,,TARGET_HIT,0.499,1
 2026-11-30,POWERGRID.NS,,,,,,,,,,,,16.55,,TARGET_HIT,0.5,1
+2026-12-01,HDFCLIFE.NS,,,,,,,,,,,,16.16,,TARGET_HIT,0.5,1
