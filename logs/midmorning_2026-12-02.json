@@ -1,0 +1,17 @@
+{
+  "date": "Wednesday, 02 December 2026",
+  "checks": [
+    {
+      "ticker": "POWERGRID.NS",
+      "symbol": "POWERGRID",
+      "premarket_price": NaN,
+      "predicted_day_high": NaN,
+      "current_price": 271.54998779296875,
+      "vs_8am_pct": NaN,
+      "status": "REVERSED",
+      "note": "Moved against prediction. Will be excluded from 10:05 AM signals.",
+      "vol_ratio": 2.0630616393018157,
+      "avg_volume": 12409742.85
+    }
+  ]
+}
