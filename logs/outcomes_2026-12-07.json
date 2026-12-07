@@ -1,0 +1,96 @@
+{
+  "date": "Monday, 07 December 2026",
+  "summary": {
+    "total_pnl_inr": -4.3,
+    "targets_hit": 2,
+    "stops_hit": 1,
+    "squared_off": 0,
+    "win_rate": 66.7,
+    "total_trades": 3
+  },
+  "outcomes": [
+    {
+      "ticker": "HDFCBANK.NS",
+      "symbol": "HDFCBANK",
+      "entry_price": 862.0999755859375,
+      "confidence": 100.0,
+      "reasons": [
+        "\u2705 Above 8AM price (\u20b9862.10 vs \u20b9862.10)",
+        "\u2705 Above 20-day MA",
+        "\u2705 Volume on track (0.7x)",
+        "\u2705 MACD bullish",
+        "\u2705 3.00% headroom to \u20b9887.97"
+      ],
+      "capital_allocated": 3333.3333333333335,
+      "qty": 3,
+      "target_price": 866.41,
+      "stoploss_price": 853.48,
+      "actual_capital": 2586.3,
+      "max_profit": 12.93,
+      "max_loss": 25.86,
+      "day_high": 871.7999877929688,
+      "day_low": 846.0,
+      "day_close": 862.0999755859375,
+      "result": "TARGET_HIT",
+      "exit_price": 866.41,
+      "pnl_pct": 0.5,
+      "date": "2026-12-07"
+    },
+    {
+      "ticker": "KOTAKBANK.NS",
+      "symbol": "KOTAKBANK",
+      "entry_price": 529.9500122070312,
+      "confidence": 100.0,
+      "reasons": [
+        "\u2705 Above 8AM price (\u20b9529.95 vs \u20b9529.95)",
+        "\u2705 Above 20-day MA",
+        "\u2705 Volume on track (1.2x)",
+        "\u2705 MACD bullish",
+        "\u2705 0.51% headroom to \u20b9532.64",
+        "\ud83d\udca1 Gap up +0.39% holding \u2014 adds confidence"
+      ],
+      "capital_allocated": 3333.3333333333335,
+      "qty": 6,
+      "target_price": 532.6,
+      "stoploss_price": 524.65,
+      "actual_capital": 3179.7,
+      "max_profit": 15.9,
+      "max_loss": 31.8,
+      "day_high": 537.0499877929688,
+      "day_low": 514.0,
+      "day_close": 529.9500122070312,
+      "result": "TARGET_HIT",
+      "exit_price": 532.6,
+      "pnl_pct": 0.5,
+      "date": "2026-12-07"
+    },
+    {
+      "ticker": "WIPRO.NS",
+      "symbol": "WIPRO",
+      "entry_price": 195.49000549316406,
+      "confidence": 100.0,
+      "reasons": [
+        "\u2705 Above 8AM price (\u20b9195.49 vs \u20b9195.49)",
+        "\u2705 Above 20-day MA",
+        "\u2705 Volume on track (1.2x)",
+        "\u2705 MACD bullish",
+        "\u2705 0.83% headroom to \u20b9197.12",
+        "\ud83d\udca1 Gap up +0.76% holding \u2014 adds confidence"
+      ],
+      "capital_allocated": 3333.3333333333335,
+      "qty": 17,
+      "target_price": 196.47,
+      "stoploss_price": 193.54,
+      "actual_capital": 3323.33,
+      "max_profit": 16.62,
+      "max_loss": 33.23,
+      "day_high": 195.49000549316406,
+      "day_low": 191.5,
+      "day_close": 195.49000549316406,
+      "result": "STOPLOSS_HIT",
+      "exit_price": 193.54,
+      "pnl_pct": -0.997,
+      "date": "2026-12-07"
+    }
+  ]
+}
