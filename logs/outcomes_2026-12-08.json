@@ -1,0 +1,122 @@
+{
+  "date": "Tuesday, 08 December 2026",
+  "summary": {
+    "total_pnl_inr": -17.96,
+    "targets_hit": 2,
+    "stops_hit": 2,
+    "squared_off": 0,
+    "win_rate": 50.0,
+    "total_trades": 4
+  },
+  "outcomes": [
+    {
+      "ticker": "HDFCBANK.NS",
+      "symbol": "HDFCBANK",
+      "entry_price": 869.0,
+      "confidence": 100.0,
+      "reasons": [
+        "\u2705 Above 8AM price (\u20b9869.00 vs \u20b9869.00)",
+        "\u2705 Above 20-day MA",
+        "\u2705 Volume on track (0.4x)",
+        "\u2705 MACD bullish",
+        "\u2705 2.16% headroom to \u20b9887.74",
+        "\ud83d\udca1 Gap up +0.55% holding \u2014 adds confidence"
+      ],
+      "capital_allocated": 2500.0,
+      "qty": 2,
+      "target_price": 873.34,
+      "stoploss_price": 860.31,
+      "actual_capital": 1738.0,
+      "max_profit": 8.69,
+      "max_loss": 17.38,
+      "day_high": 870.6500244140625,
+      "day_low": 859.5,
+      "day_close": 869.0,
+      "result": "STOPLOSS_HIT",
+      "exit_price": 860.31,
+      "pnl_pct": -1.0,
+      "date": "2026-12-08"
+    },
+    {
+      "ticker": "KOTAKBANK.NS",
+      "symbol": "KOTAKBANK",
+      "entry_price": 522.4000244140625,
+      "confidence": 100.0,
+      "reasons": [
+        "\u2705 Above 8AM price (\u20b9522.40 vs \u20b9522.40)",
+        "\u2705 Above 20-day MA",
+        "\u2705 Volume on track (0.8x)",
+        "\u2705 MACD bullish",
+        "\u2705 4.44% headroom to \u20b9545.57"
+      ],
+      "capital_allocated": 2500.0,
+      "qty": 4,
+      "target_price": 525.01,
+      "stoploss_price": 517.18,
+      "actual_capital": 2089.6,
+      "max_profit": 10.45,
+      "max_loss": 20.9,
+      "day_high": 529.0,
+      "day_low": 516.9000244140625,
+      "day_close": 522.4000244140625,
+      "result": "TARGET_HIT",
+      "exit_price": 525.01,
+      "pnl_pct": 0.5,
+      "date": "2026-12-08"
+    },
+    {
+      "ticker": "NTPC.NS",
+      "symbol": "NTPC",
+      "entry_price": 328.75,
+      "confidence": 100.0,
+      "reasons": [
+        "\u2705 Above 8AM price (\u20b9328.75 vs \u20b9328.75)",
+        "\u2705 Above 20-day MA",
+        "\u2705 Volume on track (0.8x)",
+        "\u2705 MACD bullish",
+        "\u2705 0.72% headroom to \u20b9331.11"
+      ],
+      "capital_allocated": 2500.0,
+      "qty": 7,
+      "target_price": 330.39,
+      "stoploss_price": 325.46,
+      "actual_capital": 2301.25,
+      "max_profit": 11.51,
+      "max_loss": 23.01,
+      "day_high": 328.75,
+      "day_low": 319.95001220703125,
+      "day_close": 328.75,
+      "result": "STOPLOSS_HIT",
+      "exit_price": 325.46,
+      "pnl_pct": -1.001,
+      "date": "2026-12-08"
+    },
+    {
+      "ticker": "WIPRO.NS",
+      "symbol": "WIPRO",
+      "entry_price": 200.89999389648438,
+      "confidence": 100.0,
+      "reasons": [
+        "\u2705 Above 8AM price (\u20b9200.90 vs \u20b9200.90)",
+        "\u2705 Above 20-day MA",
+        "\u2705 Volume on track (1.8x)",
+        "\u2705 MACD bullish",
+        "\u2705 0.61% headroom to \u20b9202.12"
+      ],
+      "capital_allocated": 2500.0,
+      "qty": 12,
+      "target_price": 201.9,
+      "stoploss_price": 198.89,
+      "actual_capital": 2410.8,
+      "max_profit": 12.05,
+      "max_loss": 24.11,
+      "day_high": 201.9499969482422,
+      "day_low": 195.50999450683594,
+      "day_close": 200.89999389648438,
+      "result": "TARGET_HIT",
+      "exit_price": 201.9,
+      "pnl_pct": 0.498,
+      "date": "2026-12-08"
+    }
+  ]
+}
