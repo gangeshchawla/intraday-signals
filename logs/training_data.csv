@@ -267,3 +267,4 @@ date,ticker,rsi,macd_diff,sma20_ratio,sma50_ratio,atr_ratio,vol_ratio,volatility
 2026-12-08,WIPRO.NS,,,,,,,,,,,,14.96,,TARGET_HIT,0.498,1
 2026-12-09,KOTAKBANK.NS,,,,,,,,,,,,14.43,,TARGET_HIT,0.499,1
 2026-12-09,ONGC.NS,,,,,,,,,,,,14.43,,TARGET_HIT,0.498,1
+2026-12-09,WIPRO.NS,,,,,,,,,,,,14.43,,STOPLOSS_HIT,-0.998,0
