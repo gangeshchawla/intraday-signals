@@ -1,0 +1,104 @@
+{
+  "date": "Thursday, 10 December 2026",
+  "total_capital": 10000,
+  "orders": [
+    {
+      "ticker": "KOTAKBANK.NS",
+      "symbol": "KOTAKBANK",
+      "entry_price": 518.7000122070312,
+      "confidence": 100.0,
+      "reasons": [
+        "\u2705 Above 8AM price (\u20b9518.70 vs \u20b9518.70)",
+        "\u2705 Above 20-day MA",
+        "\u2705 Volume on track (0.8x)",
+        "\u2705 MACD bullish",
+        "\u2705 3.00% headroom to \u20b9534.25"
+      ],
+      "capital_allocated": 5000.0,
+      "qty": 9,
+      "target_price": 521.29,
+      "stoploss_price": 513.51,
+      "actual_capital": 4668.3,
+      "max_profit": 23.34,
+      "max_loss": 46.68
+    },
+    {
+      "ticker": "WIPRO.NS",
+      "symbol": "WIPRO",
+      "entry_price": 204.2899932861328,
+      "confidence": 100.0,
+      "reasons": [
+        "\u2705 Above 8AM price (\u20b9204.29 vs \u20b9204.29)",
+        "\u2705 Above 20-day MA",
+        "\u2705 Volume on track (1.3x)",
+        "\u2705 MACD bullish",
+        "\u2705 2.42% headroom to \u20b9209.23",
+        "\ud83d\udca1 Gap up +0.38% holding \u2014 adds confidence"
+      ],
+      "capital_allocated": 5000.0,
+      "qty": 24,
+      "target_price": 205.31,
+      "stoploss_price": 202.25,
+      "actual_capital": 4902.96,
+      "max_profit": 24.51,
+      "max_loss": 49.03
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "ASIANPAINT",
+      "reasons": [
+        "\u274c MACD bearish"
+      ]
+    },
+    {
+      "symbol": "BRITANNIA",
+      "reasons": [
+        "\u274c MACD bearish"
+      ]
+    },
+    {
+      "symbol": "GRASIM",
+      "reasons": [
+        "\u274c MACD bearish"
+      ]
+    },
+    {
+      "symbol": "HDFCBANK",
+      "reasons": [
+        "\u274c MACD bearish"
+      ]
+    },
+    {
+      "symbol": "ICICIBANK",
+      "reasons": [
+        "\u274c MACD bearish"
+      ]
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "reasons": [
+        "\u274c MACD bearish",
+        "\u274c Only -0.34% headroom to \u20b9974.67"
+      ]
+    },
+    {
+      "symbol": "ITC",
+      "reasons": [
+        "\u274c MACD bearish"
+      ]
+    },
+    {
+      "symbol": "POWERGRID",
+      "reasons": [
+        "\u274c MACD bearish"
+      ]
+    },
+    {
+      "symbol": "SBIN",
+      "reasons": [
+        "\u274c MACD bearish"
+      ]
+    }
+  ]
+}
