@@ -1,0 +1,40 @@
+{
+  "date": "Monday, 14 December 2026",
+  "summary": {
+    "total_pnl_inr": 49.53,
+    "targets_hit": 1,
+    "stops_hit": 0,
+    "squared_off": 0,
+    "win_rate": 100.0,
+    "total_trades": 1
+  },
+  "outcomes": [
+    {
+      "ticker": "WIPRO.NS",
+      "symbol": "WIPRO",
+      "entry_price": 197.74000549316406,
+      "confidence": 100.0,
+      "reasons": [
+        "\u2705 Above 8AM price (\u20b9197.74 vs \u20b9197.74)",
+        "\u2705 Above 20-day MA",
+        "\u2705 Volume on track (0.5x)",
+        "\u2705 MACD bullish",
+        "\u2705 4.57% headroom to \u20b9206.78"
+      ],
+      "capital_allocated": 10000.0,
+      "qty": 50,
+      "target_price": 198.73,
+      "stoploss_price": 195.76,
+      "actual_capital": 9887.0,
+      "max_profit": 49.44,
+      "max_loss": 98.87,
+      "day_high": 198.85000610351562,
+      "day_low": 195.60000610351562,
+      "day_close": 197.74000549316406,
+      "result": "TARGET_HIT",
+      "exit_price": 198.73,
+      "pnl_pct": 0.501,
+      "date": "2026-12-14"
+    }
+  ]
+}
