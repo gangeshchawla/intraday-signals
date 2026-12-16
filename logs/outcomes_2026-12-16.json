@@ -1,0 +1,68 @@
+{
+  "date": "Wednesday, 16 December 2026",
+  "summary": {
+    "total_pnl_inr": 48.69,
+    "targets_hit": 2,
+    "stops_hit": 0,
+    "squared_off": 0,
+    "win_rate": 100.0,
+    "total_trades": 2
+  },
+  "outcomes": [
+    {
+      "ticker": "HDFCLIFE.NS",
+      "symbol": "HDFCLIFE",
+      "entry_price": 609.2999877929688,
+      "confidence": 100.0,
+      "reasons": [
+        "\u2705 Above 8AM price (\u20b9609.30 vs \u20b9609.30)",
+        "\u2705 Above 20-day MA",
+        "\u2705 Volume on track (1.4x)",
+        "\u2705 MACD bullish",
+        "\u2705 1.72% headroom to \u20b9619.80",
+        "\ud83d\udca1 Gap up +1.01% holding \u2014 adds confidence"
+      ],
+      "capital_allocated": 5000.0,
+      "qty": 8,
+      "target_price": 612.35,
+      "stoploss_price": 603.21,
+      "actual_capital": 4874.4,
+      "max_profit": 24.37,
+      "max_loss": 48.74,
+      "day_high": 616.7000122070312,
+      "day_low": 598.2000122070312,
+      "day_close": 609.2999877929688,
+      "result": "TARGET_HIT",
+      "exit_price": 612.35,
+      "pnl_pct": 0.501,
+      "date": "2026-12-16"
+    },
+    {
+      "ticker": "WIPRO.NS",
+      "symbol": "WIPRO",
+      "entry_price": 194.19000244140625,
+      "confidence": 100.0,
+      "reasons": [
+        "\u2705 Above 8AM price (\u20b9194.19 vs \u20b9194.19)",
+        "\u2705 Above 20-day MA",
+        "\u2705 Volume on track (0.8x)",
+        "\u2705 MACD bullish",
+        "\u2705 4.39% headroom to \u20b9202.71"
+      ],
+      "capital_allocated": 5000.0,
+      "qty": 25,
+      "target_price": 195.16,
+      "stoploss_price": 192.25,
+      "actual_capital": 4854.75,
+      "max_profit": 24.27,
+      "max_loss": 48.55,
+      "day_high": 197.38999938964844,
+      "day_low": 194.00999450683594,
+      "day_close": 194.19000244140625,
+      "result": "TARGET_HIT",
+      "exit_price": 195.16,
+      "pnl_pct": 0.5,
+      "date": "2026-12-16"
+    }
+  ]
+}
