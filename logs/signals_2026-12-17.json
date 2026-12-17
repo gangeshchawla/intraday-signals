@@ -1,0 +1,52 @@
+{
+  "date": "Thursday, 17 December 2026",
+  "total_capital": 10000,
+  "orders": [
+    {
+      "ticker": "HDFCLIFE.NS",
+      "symbol": "HDFCLIFE",
+      "entry_price": 612.6500244140625,
+      "confidence": 100.0,
+      "reasons": [
+        "\u2705 Above 8AM price (\u20b9612.65 vs \u20b9612.65)",
+        "\u2705 Above 20-day MA",
+        "\u2705 Volume on track (0.6x)",
+        "\u2705 MACD bullish",
+        "\u2705 2.27% headroom to \u20b9626.53"
+      ],
+      "capital_allocated": 10000.0,
+      "qty": 16,
+      "target_price": 615.71,
+      "stoploss_price": 606.52,
+      "actual_capital": 9802.4,
+      "max_profit": 49.01,
+      "max_loss": 98.02
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "HDFCBANK",
+      "reasons": [
+        "\u274c MACD bearish"
+      ]
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "reasons": [
+        "\u274c MACD bearish"
+      ]
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "reasons": [
+        "\u274c MACD bearish"
+      ]
+    },
+    {
+      "symbol": "TCS",
+      "reasons": [
+        "\u274c MACD bearish"
+      ]
+    }
+  ]
+}
