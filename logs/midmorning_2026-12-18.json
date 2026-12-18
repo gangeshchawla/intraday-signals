@@ -1,0 +1,173 @@
+{
+  "date": "Friday, 18 December 2026",
+  "checks": [
+    {
+      "ticker": "AXISBANK.NS",
+      "symbol": "AXISBANK",
+      "premarket_price": 1429.699951171875,
+      "predicted_day_high": 1477.5,
+      "current_price": 1429.699951171875,
+      "vs_8am_pct": 0.0,
+      "status": "ON TRACK",
+      "note": "Moving as expected. 3.34% left to predicted high.",
+      "vol_ratio": 0.6109111302553706,
+      "avg_volume": 7664844.8
+    },
+    {
+      "ticker": "CIPLA.NS",
+      "symbol": "CIPLA",
+      "premarket_price": 1520.5,
+      "predicted_day_high": 1546.76,
+      "current_price": 1520.5,
+      "vs_8am_pct": 0.0,
+      "status": "ON TRACK",
+      "note": "Moving as expected. 1.73% left to predicted high.",
+      "vol_ratio": 0.6567711447867769,
+      "avg_volume": 1900782.35
+    },
+    {
+      "ticker": "DIVISLAB.NS",
+      "symbol": "DIVISLAB",
+      "premarket_price": 12734.0,
+      "predicted_day_high": 13003.08,
+      "current_price": 12734.0,
+      "vs_8am_pct": 0.0,
+      "status": "ON TRACK",
+      "note": "Moving as expected. 2.11% left to predicted high.",
+      "vol_ratio": 0.8463111068576963,
+      "avg_volume": 606049.0
+    },
+    {
+      "ticker": "DRREDDY.NS",
+      "symbol": "DRREDDY",
+      "premarket_price": 1395.0999755859375,
+      "predicted_day_high": 1413.46,
+      "current_price": 1395.0999755859375,
+      "vs_8am_pct": 0.0,
+      "status": "ON TRACK",
+      "note": "Moving as expected. 1.32% left to predicted high.",
+      "vol_ratio": 0.6792708153055496,
+      "avg_volume": 2145415.3
+    },
+    {
+      "ticker": "HDFCBANK.NS",
+      "symbol": "HDFCBANK",
+      "premarket_price": 877.5,
+      "predicted_day_high": 899.47,
+      "current_price": 877.5,
+      "vs_8am_pct": 0.0,
+      "status": "ON TRACK",
+      "note": "Moving as expected. 2.50% left to predicted high.",
+      "vol_ratio": 0.8577009943302354,
+      "avg_volume": 33680198.8
+    },
+    {
+      "ticker": "HDFCLIFE.NS",
+      "symbol": "HDFCLIFE",
+      "premarket_price": 604.0,
+      "predicted_day_high": 630.01,
+      "current_price": 604.0,
+      "vs_8am_pct": 0.0,
+      "status": "ON TRACK",
+      "note": "Moving as expected. 4.31% left to predicted high.",
+      "vol_ratio": 0.6819679247676976,
+      "avg_volume": 3146680.25
+    },
+    {
+      "ticker": "ICICIBANK.NS",
+      "symbol": "ICICIBANK",
+      "premarket_price": 1659.5,
+      "predicted_day_high": 1675.5,
+      "current_price": 1659.5,
+      "vs_8am_pct": 0.0,
+      "status": "ON TRACK",
+      "note": "Moving as expected. 0.96% left to predicted high.",
+      "vol_ratio": 0.9592349044698391,
+      "avg_volume": 13654200.8
+    },
+    {
+      "ticker": "INDUSINDBK.NS",
+      "symbol": "INDUSINDBK",
+      "premarket_price": 985.7000122070312,
+      "predicted_day_high": 1014.66,
+      "current_price": 985.7000122070312,
+      "vs_8am_pct": 0.0,
+      "status": "ON TRACK",
+      "note": "Moving as expected. 2.94% left to predicted high.",
+      "vol_ratio": 0.4989581393985347,
+      "avg_volume": 3718227.75
+    },
+    {
+      "ticker": "ITC.NS",
+      "symbol": "ITC",
+      "premarket_price": 304.3999938964844,
+      "predicted_day_high": 306.05,
+      "current_price": 304.3999938964844,
+      "vs_8am_pct": 0.0,
+      "status": "ON TRACK",
+      "note": "Moving as expected. 0.54% left to predicted high.",
+      "vol_ratio": 1.2627158533744496,
+      "avg_volume": 17058489.4
+    },
+    {
+      "ticker": "JSWSTEEL.NS",
+      "symbol": "JSWSTEEL",
+      "premarket_price": 1312.4000244140625,
+      "predicted_day_high": 1344.97,
+      "current_price": 1312.4000244140625,
+      "vs_8am_pct": 0.0,
+      "status": "LAGGING",
+      "note": "Slightly below 8AM price. Momentum is weak but not reversed.",
+      "vol_ratio": 0.7245176093767737,
+      "avg_volume": 2008882.85
+    },
+    {
+      "ticker": "LT.NS",
+      "symbol": "LT",
+      "premarket_price": 4290.0,
+      "predicted_day_high": 4376.51,
+      "current_price": 4290.0,
+      "vs_8am_pct": 0.0,
+      "status": "ON TRACK",
+      "note": "Moving as expected. 2.02% left to predicted high.",
+      "vol_ratio": 0.8414840746257849,
+      "avg_volume": 1769680.55
+    },
+    {
+      "ticker": "POWERGRID.NS",
+      "symbol": "POWERGRID",
+      "premarket_price": 267.04998779296875,
+      "predicted_day_high": 272.11,
+      "current_price": 267.04998779296875,
+      "vs_8am_pct": 0.0,
+      "status": "ON TRACK",
+      "note": "Moving as expected. 1.89% left to predicted high.",
+      "vol_ratio": 0.4807987593584581,
+      "avg_volume": 11622374.0
+    },
+    {
+      "ticker": "SUNPHARMA.NS",
+      "symbol": "SUNPHARMA",
+      "premarket_price": 2075.0,
+      "predicted_day_high": 2141.73,
+      "current_price": 2075.0,
+      "vs_8am_pct": 0.0,
+      "status": "ON TRACK",
+      "note": "Moving as expected. 3.22% left to predicted high.",
+      "vol_ratio": 1.2532126013773885,
+      "avg_volume": 2478073.55
+    },
+    {
+      "ticker": "TECHM.NS",
+      "symbol": "TECHM",
+      "premarket_price": 931.5,
+      "predicted_day_high": 982.15,
+      "current_price": 931.5,
+      "vs_8am_pct": 0.0,
+      "status": "ON TRACK",
+      "note": "Moving as expected. 5.44% left to predicted high.",
+      "vol_ratio": 0.7758861428195463,
+      "avg_volume": 5671484.2
+    }
+  ]
+}
