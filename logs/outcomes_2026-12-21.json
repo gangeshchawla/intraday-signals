@@ -1,0 +1,40 @@
+{
+  "date": "Monday, 21 December 2026",
+  "summary": {
+    "total_pnl_inr": 47.64,
+    "targets_hit": 1,
+    "stops_hit": 0,
+    "squared_off": 0,
+    "win_rate": 100.0,
+    "total_trades": 1
+  },
+  "outcomes": [
+    {
+      "ticker": "HDFCLIFE.NS",
+      "symbol": "HDFCLIFE",
+      "entry_price": 596.7000122070312,
+      "confidence": 100.0,
+      "reasons": [
+        "\u2705 Above 8AM price (\u20b9596.70 vs \u20b9596.70)",
+        "\u2705 Above 20-day MA",
+        "\u2705 Volume on track (0.7x)",
+        "\u2705 MACD bullish",
+        "\u2705 4.07% headroom to \u20b9621.01"
+      ],
+      "capital_allocated": 10000.0,
+      "qty": 16,
+      "target_price": 599.68,
+      "stoploss_price": 590.73,
+      "actual_capital": 9547.2,
+      "max_profit": 47.74,
+      "max_loss": 95.47,
+      "day_high": 606.0,
+      "day_low": 592.4500122070312,
+      "day_close": 596.7000122070312,
+      "result": "TARGET_HIT",
+      "exit_price": 599.68,
+      "pnl_pct": 0.499,
+      "date": "2026-12-21"
+    }
+  ]
+}
