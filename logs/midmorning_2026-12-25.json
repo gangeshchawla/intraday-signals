@@ -1,0 +1,17 @@
+{
+  "date": "Friday, 25 December 2026",
+  "checks": [
+    {
+      "ticker": "INDUSINDBK.NS",
+      "symbol": "INDUSINDBK",
+      "premarket_price": NaN,
+      "predicted_day_high": NaN,
+      "current_price": 1015.2000122070312,
+      "vs_8am_pct": NaN,
+      "status": "REVERSED",
+      "note": "Moved against prediction. Will be excluded from 10:05 AM signals.",
+      "vol_ratio": 1.5245547173279703,
+      "avg_volume": 3034592.7
+    }
+  ]
+}
