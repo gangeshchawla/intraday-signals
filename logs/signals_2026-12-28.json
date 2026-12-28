@@ -1,0 +1,100 @@
+{
+  "date": "Monday, 28 December 2026",
+  "total_capital": 10000,
+  "orders": [
+    {
+      "ticker": "HINDALCO.NS",
+      "symbol": "HINDALCO",
+      "entry_price": 919.5499877929688,
+      "confidence": 100.0,
+      "reasons": [
+        "\u2705 Above 8AM price (\u20b9919.55 vs \u20b9919.55)",
+        "\u2705 Above 20-day MA",
+        "\u2705 Volume on track (0.6x)",
+        "\u2705 MACD bullish",
+        "\u2705 2.10% headroom to \u20b9938.84"
+      ],
+      "capital_allocated": 3333.3333333333335,
+      "qty": 3,
+      "target_price": 924.15,
+      "stoploss_price": 910.35,
+      "actual_capital": 2758.65,
+      "max_profit": 13.79,
+      "max_loss": 27.59
+    },
+    {
+      "ticker": "INDUSINDBK.NS",
+      "symbol": "INDUSINDBK",
+      "entry_price": 1015.2000122070312,
+      "confidence": 100.0,
+      "reasons": [
+        "\u2705 Above 8AM price (\u20b91015.20 vs \u20b91015.20)",
+        "\u2705 Above 20-day MA",
+        "\u2705 Volume on track (1.5x)",
+        "\u2705 MACD bullish",
+        "\u2705 1.25% headroom to \u20b91027.94",
+        "\ud83d\udca1 Gap up +0.37% holding \u2014 adds confidence"
+      ],
+      "capital_allocated": 3333.3333333333335,
+      "qty": 3,
+      "target_price": 1020.28,
+      "stoploss_price": 1005.05,
+      "actual_capital": 3045.6,
+      "max_profit": 15.23,
+      "max_loss": 30.46
+    },
+    {
+      "ticker": "POWERGRID.NS",
+      "symbol": "POWERGRID",
+      "entry_price": 267.79998779296875,
+      "confidence": 100.0,
+      "reasons": [
+        "\u2705 Above 8AM price (\u20b9267.80 vs \u20b9267.80)",
+        "\u2705 Above 20-day MA",
+        "\u2705 Volume on track (0.5x)",
+        "\u2705 MACD bullish",
+        "\u2705 2.39% headroom to \u20b9274.21"
+      ],
+      "capital_allocated": 3333.3333333333335,
+      "qty": 12,
+      "target_price": 269.14,
+      "stoploss_price": 265.12,
+      "actual_capital": 3213.6,
+      "max_profit": 16.07,
+      "max_loss": 32.14
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "APOLLOHOSP",
+      "reasons": [
+        "\u274c MACD bearish"
+      ]
+    },
+    {
+      "symbol": "DIVISLAB",
+      "reasons": [
+        "\u274c MACD bearish"
+      ]
+    },
+    {
+      "symbol": "EICHERMOT",
+      "reasons": [
+        "\u274c Weak volume (0.4x avg)",
+        "\u274c MACD bearish"
+      ]
+    },
+    {
+      "symbol": "GRASIM",
+      "reasons": [
+        "\u274c MACD bearish"
+      ]
+    },
+    {
+      "symbol": "TITAN",
+      "reasons": [
+        "\u274c Weak volume (0.3x avg)"
+      ]
+    }
+  ]
+}
