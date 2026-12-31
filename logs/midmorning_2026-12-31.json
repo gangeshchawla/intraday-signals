@@ -1,0 +1,41 @@
+{
+  "date": "Thursday, 31 December 2026",
+  "checks": [
+    {
+      "ticker": "BAJAJ-AUTO.NS",
+      "symbol": "BAJAJ-AUTO",
+      "premarket_price": NaN,
+      "predicted_day_high": NaN,
+      "current_price": 10400.0,
+      "vs_8am_pct": NaN,
+      "status": "REVERSED",
+      "note": "Moved against prediction. Will be excluded from 10:05 AM signals.",
+      "vol_ratio": 1.6215571670630928,
+      "avg_volume": 351384.15
+    },
+    {
+      "ticker": "SUNPHARMA.NS",
+      "symbol": "SUNPHARMA",
+      "premarket_price": NaN,
+      "predicted_day_high": NaN,
+      "current_price": 2206.199951171875,
+      "vs_8am_pct": NaN,
+      "status": "REVERSED",
+      "note": "Moved against prediction. Will be excluded from 10:05 AM signals.",
+      "vol_ratio": 1.5257316764146343,
+      "avg_volume": 2798698.25
+    },
+    {
+      "ticker": "TATASTEEL.NS",
+      "symbol": "TATASTEEL",
+      "premarket_price": NaN,
+      "predicted_day_high": NaN,
+      "current_price": 155.07000732421875,
+      "vs_8am_pct": NaN,
+      "status": "REVERSED",
+      "note": "Moved against prediction. Will be excluded from 10:05 AM signals.",
+      "vol_ratio": 1.6631369371203315,
+      "avg_volume": 22551333.25
+    }
+  ]
+}
