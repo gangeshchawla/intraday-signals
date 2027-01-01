@@ -1,0 +1,17 @@
+{
+  "date": "Friday, 01 January 2027",
+  "checks": [
+    {
+      "ticker": "BAJAJ-AUTO.NS",
+      "symbol": "BAJAJ-AUTO",
+      "premarket_price": NaN,
+      "predicted_day_high": NaN,
+      "current_price": 10840.0,
+      "vs_8am_pct": NaN,
+      "status": "REVERSED",
+      "note": "Moved against prediction. Will be excluded from 10:05 AM signals.",
+      "vol_ratio": 1.5180796687918563,
+      "avg_volume": 362731.95
+    }
+  ]
+}
